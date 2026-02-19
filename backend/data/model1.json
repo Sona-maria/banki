@@ -1,0 +1,126 @@
+{
+    "nodes": [
+        {
+            "id": "A",
+            "user": "Sona Maria Sony",
+            "risk": 92,
+            "accountNumber": "8821-4455-1029",
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "B",
+            "user": "Ramesh Kumar",
+            "risk": 88,
+            "accountNumber": "9931-2211-0098",
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "C",
+            "user": "Anita Desai",
+            "risk": 75,
+            "accountNumber": "7766-1122-3344",
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "D",
+            "user": "Vikram Singh",
+            "risk": 65,
+            "accountNumber": "5544-3322-1100",
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "E",
+            "user": "Priya Patel",
+            "risk": 45,
+            "accountNumber": "2233-4455-6677",
+            "color": "#7F1D1D"
+        },
+        {
+            "id": "F",
+            "user": "Global Traders Ltd",
+            "risk": 30,
+            "accountNumber": "1122-8899-7766",
+            "color": "#EA580C"
+        },
+        {
+            "id": "G",
+            "user": "John Doe",
+            "risk": 20,
+            "accountNumber": "9988-7766-5544",
+            "color": "#EA580C"
+        },
+        {
+            "id": "H",
+            "user": "Alice Smith",
+            "risk": 15,
+            "accountNumber": "3344-5566-7788",
+            "color": "#EA580C"
+        },
+        {
+            "id": "I",
+            "user": "Robert Brown",
+            "risk": 10,
+            "accountNumber": "4455-6677-8899",
+            "color": "#FACC15"
+        },
+        {
+            "id": "J",
+            "user": "Tech Solutions Inc",
+            "risk": 5,
+            "accountNumber": "6677-8899-0011",
+            "color": "#FACC15"
+        }
+    ],
+    "links": [
+        {
+            "source": "A",
+            "target": "B",
+            "color": "#7F1D1D"
+        },
+        {
+            "source": "B",
+            "target": "C",
+            "color": "#7F1D1D"
+        },
+        {
+            "source": "C",
+            "target": "D",
+            "color": "#7F1D1D"
+        },
+        {
+            "source": "D",
+            "target": "E",
+            "color": "#7F1D1D"
+        },
+        {
+            "source": "E",
+            "target": "A",
+            "color": "#7F1D1D"
+        },
+        {
+            "source": "F",
+            "target": "G",
+            "color": "#EA580C"
+        },
+        {
+            "source": "G",
+            "target": "H",
+            "color": "#EA580C"
+        },
+        {
+            "source": "H",
+            "target": "F",
+            "color": "#EA580C"
+        },
+        {
+            "source": "A",
+            "target": "I",
+            "color": "#FACC15"
+        },
+        {
+            "source": "I",
+            "target": "J",
+            "color": "#FACC15"
+        }
+    ]
+}
